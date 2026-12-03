@@ -25,6 +25,7 @@ h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.03;margin:18px 0 8px;color:#76
 .hero-cat{display:block;width:min(190px,52vw);height:auto;margin:14px auto 0;animation:bob 2.2s ease-in-out infinite;filter:drop-shadow(0 8px 10px #b9822a33)}
 @keyframes bob{50%{transform:translateY(-8px) rotate(5deg)}}
 .notice,
+.pill,
 .ticket {
     background: linear-gradient(120deg, #fff4c9, #ffe1ed);
     border: 2px dashed #a66c86;
@@ -265,9 +266,9 @@ async function downloadCertificate(){
  x.fillStyle='#665a70';x.font='32px Arial';x.fillText('This very important document is proudly awarded to',700,360);
  x.fillStyle='#e45d91';x.font='bold 74px Georgia';x.fillText('URUSHA',700,455);
  x.fillStyle='#665a70';x.font='30px Arial';x.fillText('for receiving a lifetime membership to having',700,525);
- x.fillStyle='#7448a8';x.font='bold 49px Arial';x.fillText('ONE CERTIFIED STUPID FRIEND (ME) 😂',700,600);
- x.fillStyle='#665a70';x.font='26px Arial';x.fillText('Includes random memes, questionable jokes & occasional nonsense.',700,665);
- x.fillStyle='#8c6aa7';x.font='bold 25px Arial';x.fillText('VALIDITY: LIFETIME     •     SUBSCRIPTION FEE: ZERO',700,718);
+ x.fillStyle='#7448a8';x.font='bold 49px Arial';x.fillText('ONE CERTIFIED STUPID FRIEND 😂',700,600);
+ x.fillStyle='#665a70';x.font='26px Arial';x.fillText('Includes unlimited stupidity, dramatic reactions & occasional wisdom.',700,665);
+ x.fillStyle='#8c6aa7';x.font='bold 25px Arial';x.fillText('• VALIDITY: Lifetime     • SUBSCRIPTION FEE: Absolutely None',700,718);
  x.font='22px Arial';x.fillText('Approved by the Friendship Lottery Committee (1 member, 0 qualifications)',700,762);
  x.fillStyle='#665a70';x.font='bold 23px Arial';x.fillText('Signed by: Your stupid friend',700,820);
  if(sig.naturalWidth){const sw=180,sh=sw*sig.naturalHeight/sig.naturalWidth;x.drawImage(sig,700-sw/2,838,sw,sh);}
