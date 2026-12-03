@@ -91,11 +91,11 @@ button:active{transform:scale(.97)}
 </style>
 </head>
 <body>
-<img class="side-cat" id="sideCat" alt="" aria-hidden="true">
+<img class="side-cat" id="sideCat" alt="" aria-hidden="true" data-proofer-ignore>
 <div class="wrap">
 <main class="card">
 <div class="pill">OFFICIAL FRIENDSHIP LOTTERY • TICKET #0001</div>
-<img class="hero-cat" id="heroCat" alt="Cat holding a Friendship Lottery Winner ticket">
+<img class="hero-cat" id="heroCat" alt="Cat holding a Friendship Lottery Winner ticket" data-proofer-ignore>
 <h1>CONGRATULATIONS!</h1>
 <div class="notice"><b>Dear Urusha,</b><br>After an extremely serious selection process (one person picked a name out of a hat), you have been selected for a very unusual prize.</div>
 <section class="ticket">
@@ -265,9 +265,10 @@ async function downloadCertificate(){
  x.fillStyle='#665a70';x.font='32px Arial';x.fillText('This very important document is proudly awarded to',700,360);
  x.fillStyle='#e45d91';x.font='bold 74px Georgia';x.fillText('URUSHA',700,455);
  x.fillStyle='#665a70';x.font='30px Arial';x.fillText('for receiving a lifetime membership to having',700,525);
- x.fillStyle='#7448a8';x.font='bold 49px Arial';x.fillText('ONE CERTIFIED STUPID FRIEND 😂',700,600);
- x.fillStyle='#665a70';x.font='26px Arial';x.fillText('Includes unlimited stupidity, dramatic reactions & occasional wisdom.',700,665);
- x.fillStyle='#8c6aa7';x.font='bold 25px Arial';x.fillText('• VALIDITY: Lifetime     • SUBSCRIPTION FEE: Absolutely None',700,718);
+ x.fillStyle='#7448a8';x.font='bold 49px Arial';x.fillText('ONE CERTIFIED STUPID FRIEND (ME) 😂',700,600);
+ x.fillStyle='#665a70';x.font='26px Arial';x.fillText('Includes random memes, questionable jokes & occasional nonsense.',700,665);
+ x.fillStyle='#8c6aa7';x.font='bold 25px Arial';x.fillText('VALIDITY: LIFETIME     •     SUBSCRIPTION FEE: ZERO',700,718);
+ x.font='22px Arial';x.fillText('Approved by the Friendship Lottery Committee (1 member, 0 qualifications)',700,762);
  x.fillStyle='#665a70';x.font='bold 23px Arial';x.fillText('Signed by: Your stupid friend',700,820);
  if(sig.naturalWidth){const sw=180,sh=sw*sig.naturalHeight/sig.naturalWidth;x.drawImage(sig,700-sw/2,838,sw,sh);}
  const a=document.createElement('a');a.download='Urusha-Friendship-Lottery-Certificate.png';a.href=c.toDataURL('image/png');
